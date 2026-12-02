@@ -1246,7 +1246,7 @@ document.addEventListener('DOMContentLoaded', function() {
 const bookmarkData = [
   {"type":"divider","title":"Works Tools"},
   {"cat":"아이클라우드","links":[["홈","https://www.icloud.com/"]
-                           ,["할일(미리알림)","https://www.icloud.com/reminders/"]
+                           ,["미리알림","https://www.icloud.com/reminders/"]
                            ,["메모·노트","https://www.icloud.com/notes/"]
                            ,["드라이브","https://www.icloud.com/iclouddrive/"]
                            ,["페이지스","https://www.icloud.com/pages/"]
@@ -1275,20 +1275,19 @@ const bookmarkData = [
                           ]},
 
 {"cat":"고유Ai","links":[
-    ["ChatGPT(OpenAI)-대화형 에이전트","https://chatgpt.com"],
-    ["Claude(Anthropic)-화면제어 에이전트","https://claude.ai"],
-    ["Gemini(Google)-구글연동 에이전트","https://gemini.google.com"],
-    ["NotebookLM(Google)-자료분석 도우미","https://notebook.google.com"],
-    ["Grok(xAI)-실시간 추론에이전트","https://grok.com"],
-    ["Codex CLI(OpenAI)-터미널 코딩에이전트","https://chatgpt.com/codex"]
+    ["ChatGPT(OpenAI)-범용","https://chatgpt.com"],
+    ["Claude(Anthropic)-문서독해,코딩","https://claude.ai"],
+    ["Gemini(Google)-범용","https://gemini.google.com"],
+    ["NotebookLM(Google)-폐쇄형자료분석","https://notebook.google.com"],
+    ["Grok(xAI)-실시간추론","https://grok.com"]
   ]},
   
   {"cat":"응용Ai","links":[
-    ["Perplexity-실시간 검색에이전트","https://www.perplexity.ai"],
-    ["Genspark-올인원 슈퍼에이전트","https://www.genspark.ai"],
+    ["Perplexity-실시간/출처명시","https://www.perplexity.ai"],
+    ["Genspark-올인원","https://www.genspark.ai"],
     ["Manus-클라우드 자율작업","https://manus.im"],
-    ["Devin(Cognition)-자율 AI개발자","https://devin.ai"],
-    ["OpenCode-오픈소스 코딩도구","https://opencode.ai"],
+    ["Devin(Cognition)-자율AI개발자","https://devin.ai"],
+    ["OpenCode-오픈소스코딩","https://opencode.ai"],
     ["n8n-워크플로 자동화","https://n8n.io"],
     ["Dify-에이전트 시각빌더","https://dify.ai"],
     ["Relevance AI-팀에이전트 빌더","https://relevanceai.com"],
@@ -1299,19 +1298,17 @@ const bookmarkData = [
   ]},
   
   {"cat":"특화Ai","links":[
-    ["Suno-AI 음악생성 에이전트","https://suno.com"],
-    ["Udio-보컬·작곡 생성AI","https://www.udio.com"],
-    ["Runway-영상생성·편집 AI","https://runwayml.com"],
-    ["Kling AI(Kuaishou)-고화질 영상생성 AI","https://klingai.com"],
-    ["LTX Studio(Lightricks)-스토리보드 영상제작","https://ltx.studio"],
-    ["Neural Frames-오디오반응 영상AI","https://www.neuralframes.com"],
-    ["Freebeat-음악동기화 영상제작","https://freebeat.ai"]
+    ["Suno-음악","https://suno.com"],
+    ["Udio-보컬·작곡","https://www.udio.com"],
+    ["Runway-영상","https://runwayml.com"],
+    ["Kling AI(Kuaishou)-고화질 영상","https://klingai.com"],
+    ["LTX Studio(Lightricks)-스토리보드 영상","https://ltx.studio"],
+    ["Neural Frames-오디오반응 영상","https://www.neuralframes.com"],
+    ["Freebeat-음악동기화 영상","https://freebeat.ai"]
   ]},
   
 
-
   {"type":"divider","title":"Media"},
-  
   {"cat":"SNS플랫폼","links":[
     ["인스타그램", "https://instagram.com"],
     ["쓰레드", "https://threads.com"],
@@ -1324,10 +1321,8 @@ const bookmarkData = [
                         ,["넷플릭스","https://www.netflix.com/"]
                         ,["쿠팡플레이","https://www.coupangplay.com/home"]
                         ,["유튜브차트","https://charts.youtube.com/global"]
-                        ,["유튜브라이언","https://youtube.com/playlist?list=PLQ0MDzVnOm_E&si=ARhI8gDCM1MLb84J"]
-                        ,["유튜브SY","https://www.youtube.com/channel/UCGd1lMxq6Moap4DZ6ERDktg"]
                         ,["제니퍼전","https://www.youtube.com/@jenniferjessica.violin"]
-                        ,["홀리노트채널","https://www.youtube.com/@HOLYNOTE_333"]
+                        ,["홀리노트","https://www.youtube.com/@HOLYNOTE_333"]
                        ]},
   
   {"cat":"음악","links":[["Beautiful Savior","https://www.youtube.com/watch?v=igoK7BWPWow&list=PLpWy90T8gfLjoc69XY6gDPYn7R7OonOYE&index=3"]
@@ -1348,8 +1343,8 @@ const bookmarkData = [
                        ,["국외 패션잡지 서비스","https://www.proquest.com/vogue/"]
                        ,["디지털 신문,잡지 플랫폼","https://www.pressreader.com/ko/catalog"]
                        ,["SERI","http://library.serinu.co.kr/msLoginBridge.html?p_id=busanlibrary"]
-                       ,["국외 전주제 비디오","https://video.alexanderstreet.com/channel/public-library-video-online-premium"]
-                       ,["국내·외 학술 데이터베이스","https://library.busan.go.kr/elib/module/elib/asp/search/wonmunsearchnew.do?menu_idx=123"]]},
+                       ,["국외 전 주제 비디오","https://video.alexanderstreet.com/channel/public-library-video-online-premium"]
+                       ,["국내외 학술DB","https://library.busan.go.kr/elib/module/elib/asp/search/wonmunsearchnew.do?menu_idx=123"]]},
   
  /* {"cat":"구글","links":[["메인","https://www.google.com/?hl=ko"]
                        ,["북스","https://play.google.com/books"]
@@ -1381,7 +1376,13 @@ const bookmarkData = [
   /********* 화면상 분기 지점***********/
   
  {"type":"divider","title":"검색-정보"},
-  {"cat":"포털","links":[["구글","https://www.google.com/"],["바이두","https://www.baidu.com/"],["야후재팬","https://yahoo.co.jp/"],["얀덱스","https://yandex.com/"],["네이버","https://www.naver.com"],["다음","https://www.daum.net/"]]},
+  {"cat":"포털","links":[["구글","https://www.google.com/"],
+                       ["바이두","https://www.baidu.com/"],
+                       ["야후재팬","https://yahoo.co.jp/"],
+                       ["얀덱스","https://yandex.com/"],
+                       ["네이버","https://www.naver.com"],
+                       ["다음","https://www.daum.net/"]]},
+  
   {"cat":"판매자","links":[["아마존(미)","https://www.amazon.com/"],["이베이(미국)","https://www.ebay.com/"],
                        ["쇼피(싱)","https://shopee.sg/"],
                        ["쇼피(말)","https://shopee.com.my/"],
@@ -1394,6 +1395,7 @@ const bookmarkData = [
                        ["라쿠텐(일)","https://www.rakuten.co.jp/"],
                        ["아마존독일(독)","https://www.amazon.de/"]
                        ]},
+  
   {"cat":"구매자","links":[["아마존미국(미)","https://amazon.com"],
                        ["알리익스프레스(중)","https://aliexpress.com"],
                        ["테무(중)","https://temu.com"],
@@ -1404,6 +1406,7 @@ const bookmarkData = [
                        ["아이허브(미/건강)","https://iherb.com"],
                        ["센스(캐/명품)","https://ssense.com"],
                        ]},
+  
   {"cat":"일자리","links":[["잡코리아(종합)","https://jobkorea.co.kr"],
                         ["사람인(종합)","https://saramin.co.kr"],
                         ["알바몬(알바)","https://albamon.com"],
@@ -1416,6 +1419,7 @@ const bookmarkData = [
                         ["당근알바(지역알바)","https://daangn.com"],
                         ["기장군일자리","https://busan.work.go.kr/gijangn/main.do"],
                           ]},
+  
   {"cat":"일본자료","links":[["어린이일본어","https://happylilac.net/"],
                          ["도쿄지도","https://www.tokyopocketguide.com/tokyo/index.korean.html"]
                         ]},
