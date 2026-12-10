@@ -1245,6 +1245,16 @@ document.addEventListener('DOMContentLoaded', function() {
 
 const bookmarkData = [
   {"type":"divider","title":"Works Tools"},
+
+ {"cat":"포털","links":[["구글","https://www.google.com/"],
+                       ["바이두","https://www.baidu.com/"],
+                       ["야후재팬","https://yahoo.co.jp/"],
+                       ["얀덱스","https://yandex.com/"],
+                       ["네이버","https://www.naver.com"],
+                       ["다음","https://www.daum.net/"],
+                      ["갓피플","https://cnts.godpeople.com/"]
+                      ]},
+  
   {"cat":"아이클라우드","links":[["홈","https://www.icloud.com/"]
                            ,["미리알림","https://www.icloud.com/reminders/"]
                            ,["메모·노트","https://www.icloud.com/notes/"]
@@ -1254,45 +1264,46 @@ const bookmarkData = [
                            ,["키노트","https://www.icloud.com/keynote/"]]},
   
   {"cat":"네이버","links":[["메인","https://www.naver.com/"]
-                        ,["메일","https://mail.naver.com/"]
-                        ,["캘린더","https://calendar.naver.com/"]
-                        ,["메모","https://memo.naver.com/"]
-                        ,["마이박스","https://mybox.naver.com/"]
-                        ,["블로그","https://blog.naver.com/"]
-                        ,["킵","https://keep.naver.com/"]                        
-                        ,["지도","https://map.naver.com/"]
-                        ,["사전","https://dict.naver.com/"]                 
-                        ]},
+    ,["메일","https://mail.naver.com/"]
+    ,["캘린더","https://calendar.naver.com/"]
+    ,["메모","https://memo.naver.com/"]
+    ,["마이박스","https://mybox.naver.com/"]
+    ,["블로그","https://blog.naver.com/"]
+    ,["킵","https://keep.naver.com/"]                        
+    ,["지도","https://map.naver.com/"]
+    ,["사전","https://dict.naver.com/"]                 
+    ]},
   
  
 {"cat":"AI","links":[
     ["ChatGPT","https://chatgpt.com"],
-    ["Claude","https://claude.ai"],
+    ["Claude","https://claude.ai"],    
+    ["Perplexity","https://www.perplexity.ai"],
     ["Gemini","https://gemini.google.com"],
     ["NotebookLM","https://notebook.google.com"],
     ["Grok","https://grok.com"],
     ["Lumo","https://lumo.proton.me/"],
     ["Euria","https://euria.infomaniak.com/"],
-    ["Perplexity","https://www.perplexity.ai"],
   ]},
 
 {"cat":"파일/빌드","links":[
-                      /* ["Ksuite","https://ksuite.infomaniak.com/"]
-                        ,["Proton","https://proton.me/"] */
-                        ,["샌드애니웨어(P2P+서버)","https://send-anywhere.com/ko/"]
-                        ,["Github(호스팅)","https://github.com/ryan-developer827"]
-                        ,["Netlify(배포)","https://app.netlify.com/teams/jr827"]
-                        ,["Porkbun(도메인)","https://porkbun.com/"]
-]},
+    /* ["Ksuite","https://ksuite.infomaniak.com/"]
+    ,["Proton","https://proton.me/"] */
+    ,["샌드애니웨어(P2P+서버)","https://send-anywhere.com/ko/"]
+    ,["Github(호스팅)","https://github.com/ryan-developer827"]
+    ,["Netlify(배포)","https://app.netlify.com/teams/jr827"]
+    ,["Porkbun(도메인)","https://porkbun.com/"]
+    ]},
   
   {"cat":"미디어","links":[
-                        ["부산전자도서관","https://library.busan.go.kr/elib/index.do"],
-                        ["Spotify","https://open.spotify.com/"],
-                        ["넷플릭스","https://www.netflix.com/"],
-                        ["쿠팡플레이","https://www.coupangplay.com/home"],
-                        ["유튜브","https://www.youtube.com/"]
-                       ]},
-  
+    ["부산전자도서관","https://library.busan.go.kr/elib/index.do"],
+    ["Spotify","https://open.spotify.com/"],
+    ["넷플릭스","https://www.netflix.com/"],
+    ["쿠팡플레이","https://www.coupangplay.com/home"],
+    ["유튜브","https://www.youtube.com/"]
+    ]},
+
+
 
   /********* 화면상 분기 지점***********/
 
@@ -1313,15 +1324,8 @@ const bookmarkData = [
 
   /********* 화면상 분기 지점***********/
   
- {"type":"divider","title":"검색-정보"},
-  {"cat":"포털","links":[["구글","https://www.google.com/"],
-                       ["바이두","https://www.baidu.com/"],
-                       ["야후재팬","https://yahoo.co.jp/"],
-                       ["얀덱스","https://yandex.com/"],
-                       ["네이버","https://www.naver.com"],
-                       ["다음","https://www.daum.net/"],
-                      ["갓피플","https://cnts.godpeople.com/"]
-                      ]},
+   {"type":"divider","title":"검색-정보"},
+
   
   {"cat":"판매자","links":[["아마존(미)","https://www.amazon.com/"],
                         ["이베이(미국)","https://www.ebay.com/"], 
